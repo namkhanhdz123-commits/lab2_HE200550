@@ -13,10 +13,10 @@ function Footer() {
           <div className="col-md-4">
             <h5>Student Information</h5>
 
-            <p>Student Name: Your Name</p>
-            <p>Student ID: Your ID</p>
-            <p>Class Name: Your Class</p>
-            <p>Email: your.email@example.com</p>
+            <p>Student Name: Vũ Nam Khánh</p>
+            <p>Student ID: HE200550</p>
+            <p>Class Name: Bl5M</p>
+            <p>Email: namkhanhdz@gmail.com</p>
           </div>
 
           <div className="col-md-4">
