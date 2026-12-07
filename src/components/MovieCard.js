@@ -1,6 +1,7 @@
 import React from "react";
 import { Card, Button, Badge } from "react-bootstrap";
 import { FaClock, FaTicketAlt } from "react-icons/fa";
+import movieImage from "../lab2_datas/movies.png";
 
 function MovieCard({ movie, quantity, onQuantityChange, onBuy }) {
   const soldOut = movie.availableTickets === 0;
@@ -11,11 +12,11 @@ function MovieCard({ movie, quantity, onQuantityChange, onBuy }) {
     <Card className="movie-card h-100">
       <div className="poster-wrap">
         <Card.Img
-          src={movie.image}
+          src={movieImage}
           alt={movie.name}
           className="movie-poster"
           onError={(e) => {
-            e.target.src = "https://placehold.co/600x900?text=Movie";
+            e.target.src = { movieImage };
           }}
         />
 

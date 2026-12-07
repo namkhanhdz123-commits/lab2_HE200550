@@ -159,16 +159,6 @@ function App() {
         {/* Movie List */}
         <section id="movies" className="content-section">
           <Container>
-            <div className="section-heading">
-              <div>
-                <h2>Movies</h2>
-
-                <p>Choose your favorite movie and book your tickets.</p>
-              </div>
-
-              <a href="#my-tickets">View My Tickets →</a>
-            </div>
-
             {/* Now Showing */}
             <div id="now-showing">
               <h3 className="mb-4">Now Showing</h3>

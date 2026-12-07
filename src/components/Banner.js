@@ -1,21 +1,23 @@
 import React from "react";
 import { Carousel } from "react-bootstrap";
-
+import banner1 from "../lab2_datas/banner1.jpg";
+import banner2 from "../lab2_datas/banner2.jpg";
+import banner3 from "../lab2_datas/banner3.jpg";
 const slides = [
   {
     title: "DISCOVER YOUR MOVIE",
     description: "Enjoy the latest movies and exciting cinema experiences.",
-    image: "./lab2_datas/banner1.jpg",
+    image: banner1,
   },
   {
     title: "SPECIAL MOVIE TICKET",
     description: "Get special offers when booking your favorite movie tickets.",
-    image: "./lab2_datas/banner2.jpg",
+    image: banner2,
   },
   {
     title: "BOOK YOUR TICKETS NOW",
     description: "Choose your favorite movie and book your tickets.",
-    image: "./lab2_datas/banner3.jpg",
+    image: banner3,
   },
 ];
 
@@ -41,10 +43,6 @@ function Banner() {
               <h1>{slide.title}</h1>
 
               <p>{slide.description}</p>
-
-              <a href="#movies" className="btn btn-warning">
-                Explore Movies
-              </a>
             </div>
           </div>
         </Carousel.Item>

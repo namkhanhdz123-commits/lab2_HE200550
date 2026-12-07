@@ -10,7 +10,7 @@ const movies = [
     soldTickets: 30,
     availableTickets: 70,
     status: "Now Showing",
-    image: "./movies.png",
+    image: "/lab2_datas/movies.png",
   },
   {
     id: 2,
@@ -23,7 +23,7 @@ const movies = [
     soldTickets: 50,
     availableTickets: 0,
     status: "Now Showing",
-    image: "./movies.png",
+    image: "/lab2_datas/movies.png",
   },
   {
     id: 3,
@@ -36,7 +36,7 @@ const movies = [
     soldTickets: 20,
     availableTickets: 60,
     status: "Now Showing",
-    image: "./movies.png",
+    image: "/lab2_datas/movies.png",
   },
   {
     id: 4,
@@ -49,7 +49,7 @@ const movies = [
     soldTickets: 10,
     availableTickets: 30,
     status: "Now Showing",
-    image: "./movies.png",
+    image: "/lab2_datas/movies.png",
   },
   {
     id: 5,
@@ -62,7 +62,7 @@ const movies = [
     soldTickets: 60,
     availableTickets: 0,
     status: "Now Showing",
-    image: "./movies.png",
+    image: "/lab2_datas/movies.png",
   },
   {
     id: 6,
@@ -75,7 +75,7 @@ const movies = [
     soldTickets: 45,
     availableTickets: 55,
     status: "Now Showing",
-    image: "./movies.png",
+    image: "/lab2_datas/movies.png",
   },
 ];
 
